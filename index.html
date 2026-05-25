@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>1000 BIERE SAUFEN</title>
+    <style>
+        body {
+            margin: 0;
+            background: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            color: white;
+            font-family: 'Courier New', Courier, monospace;
+            user-select: none;
+        }
+        h1 {
+            margin: 5px 0;
+            color: #ffcc00;
+            text-shadow: 2px 2px #000;
+        }
+        .controls {
+            margin-bottom: 10px;
+            font-size: 13px;
+            color: #aaa;
+            text-align: center;
+            line-height: 1.4;
+        }
+        canvas {
+            border: 4px solid #ffcc00;
+            background: #222;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍻 1000 BIERE SAUFEN 🍻</h1>
+    <div class="controls">
+        S1: [WASD] & [Q] | S2: [TGFH] & [R] | S3: [IKJL] & [U] | S4: [ÜÄÖ#] & [P]<br>
+        Achtung: Nur trinken bei DURST! Pinkeln bei Ed Sheerans Gitarre! 100 verkippte Biere = GAME OVER!
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <script src="game.js"></script>
+</body>
+</html>
